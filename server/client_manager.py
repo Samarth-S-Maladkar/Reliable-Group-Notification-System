@@ -11,4 +11,6 @@ class ClientManager:
 
     def get_clients(self):
         with self._lock:
-            return dict(self.clients)  # return a copy
+            return dict(self.clients)  
+        
+#using locks to avoid race conditions.
